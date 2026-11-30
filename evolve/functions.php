@@ -391,17 +391,36 @@ if ( ! is_admin() && evolve_theme_mod( 'evl_jquery', '0' ) != '1' ) {
     Main Styles/Scripts To Enqueue
     ======================================= */
 
+if ( ! function_exists( 'evolve_asset_version' ) ) {
+	/**
+	 * The theme's version, for the addresses of its own stylesheets and scripts. With it in the address,
+	 * browsers and caches fetch the new files after a theme update instead of keeping the old ones.
+	 *
+	 * @return string
+	 */
+	function evolve_asset_version() {
+		static $version = null;
+
+		if ( null === $version ) {
+			$version = (string) wp_get_theme( get_template() )->get( 'Version' );
+		}
+
+		return $version;
+	}
+}
+
 if ( ! function_exists( 'evolve_scripts' ) ) {
 	function evolve_scripts() {
 		global $post, $css_data;
 
 		// Bootstrap CSS
 
-		wp_enqueue_style( 'evolve-bootstrap', get_template_directory_uri() . '/assets/css/bootstrap.min.css', false );
-		wp_enqueue_style( 'evolve-fw', get_template_directory_uri() . '/assets/css/fw-all.min.css', array(), '', 'all' );
+		wp_enqueue_style( 'evolve-bootstrap', get_template_directory_uri() . '/assets/css/bootstrap.min.css', false, evolve_asset_version() );
+		wp_enqueue_style( 'evolve-fw', get_template_directory_uri() . '/assets/css/fw-all.min.css', array(), evolve_asset_version(), 'all' );
 		// Main CSS
 
-		wp_enqueue_style( 'evolve-style', get_stylesheet_uri(), 'evolve-bootstrap' );
+		// A child theme's style.css carries the child theme's own version.
+		wp_enqueue_style( 'evolve-style', get_stylesheet_uri(), 'evolve-bootstrap', is_child_theme() ? (string) wp_get_theme()->get( 'Version' ) : evolve_asset_version() );
 
 		// Dynamic CSS Definitions
 
@@ -411,7 +430,7 @@ if ( ! function_exists( 'evolve_scripts' ) ) {
 
 		// Main JS
 
-		wp_enqueue_script( 'main', get_theme_file_uri( '/assets/js/main.min.js' ), array( 'jquery' ), '', true );
+		wp_enqueue_script( 'main', get_theme_file_uri( '/assets/js/main.min.js' ), array( 'jquery' ), evolve_asset_version(), true );
 
 		// Comment Reply Link
 
@@ -524,7 +543,7 @@ if ( ! function_exists( 'evolve_scripts' ) ) {
 
 				// Animate CSS
 
-				wp_enqueue_style( 'evolve-animate', get_template_directory_uri() . '/assets/css/animate.min.css', false );
+				wp_enqueue_style( 'evolve-animate', get_template_directory_uri() . '/assets/css/animate.min.css', false, evolve_asset_version() );
 
 				// WooCommerce
 
@@ -548,17 +567,23 @@ add_action( 'wp_enqueue_scripts', 'evolve_scripts' );
     ======================================= */
 
 /*
-    Fix For Servers Which Don't Cache Query Strings
+    Versions In Stylesheet And Script Addresses
     --------------------------------------- */
 
+/**
+ * Up to 3.0.8 / 4.3.11 the theme removed the version from every stylesheet and script address. After an
+ * update of the theme, a plugin or WordPress, browsers and caching services then kept the old files.
+ * The addresses are left as WordPress writes them now. The function stays for child themes that call it.
+ *
+ * @param string $src Address of a stylesheet or script
+ *
+ * @return string
+ */
 function evolve_remove_script_version( $src ) {
 	$parts = explode( '?ver', $src );
 
 	return $parts[0];
 }
-
-add_filter( 'script_loader_src', 'evolve_remove_script_version', 15, 1 );
-add_filter( 'style_loader_src', 'evolve_remove_script_version', 15, 1 );
 
 /*
     Add Button Class To Read More Link

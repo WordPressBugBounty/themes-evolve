@@ -66,13 +66,13 @@ if ( ! class_exists( 'evolve_Customizer' ) ) {
 		}
 
 		public function custom_customize_enqueue() {
-			wp_enqueue_style( 'evolve-customizer-icon', get_template_directory_uri() . '/inc/admin/customizer/assets/fonts/fontastic/styles.min.css', array(), '', 'all' );
-			wp_enqueue_style( 'evolve-customizer-css', get_template_directory_uri() . '/inc/admin/customizer/assets/css/customizer.min.css', array(), '', 'all' );
+			wp_enqueue_style( 'evolve-customizer-icon', get_template_directory_uri() . '/inc/admin/customizer/assets/fonts/fontastic/styles.min.css', array(), evolve_asset_version(), 'all' );
+			wp_enqueue_style( 'evolve-customizer-css', get_template_directory_uri() . '/inc/admin/customizer/assets/css/customizer.min.css', array(), evolve_asset_version(), 'all' );
 
 			wp_enqueue_script( 'evolve-customizer-js', get_template_directory_uri() . '/inc/admin/customizer/assets/js/customizer.min.js', array(
 				'customize-preview',
 				'jquery'
-			), '', true );
+			), evolve_asset_version(), true );
 		}
 	}
 }

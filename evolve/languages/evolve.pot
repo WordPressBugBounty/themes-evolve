@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: evolve 4.3.10\n"
+"Project-Id-Version: evolve 4.3.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/evolve\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-24T13:15:57+00:00\n"
+"POT-Creation-Date: 2026-11-29T16:35:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: evolve\n"
@@ -183,7 +183,7 @@ msgstr ""
 #: bbpress/form-topic-merge.php:106
 #: bbpress/form-topic-split.php:111
 #: bbpress/form-topic.php:251
-#: functions.php:585
+#: functions.php:610
 #: woocommerce/single-product-reviews.php:81
 msgid "Submit"
 msgstr ""
@@ -488,18 +488,18 @@ msgstr ""
 
 #: bbpress/form-user-edit.php:17
 #: inc/comments.php:235
-#: inc/woocommerce-support.php:352
+#: inc/woocommerce-support.php:353
 #: woocommerce/single-product-reviews.php:76
 msgid "Name"
 msgstr ""
 
 #: bbpress/form-user-edit.php:28
-#: inc/woocommerce-support.php:1670
+#: inc/woocommerce-support.php:1679
 msgid "First name"
 msgstr ""
 
 #: bbpress/form-user-edit.php:38
-#: inc/woocommerce-support.php:1676
+#: inc/woocommerce-support.php:1685
 msgid "Last name"
 msgstr ""
 
@@ -508,7 +508,7 @@ msgid "Nickname"
 msgstr ""
 
 #: bbpress/form-user-edit.php:58
-#: inc/woocommerce-support.php:1681
+#: inc/woocommerce-support.php:1690
 msgid "Display name"
 msgstr ""
 
@@ -535,7 +535,7 @@ msgstr ""
 #: bbpress/form-user-edit.php:129
 #: bbpress/form-user-login.php:16
 #: bbpress/form-user-register.php:21
-#: inc/woocommerce-support.php:2136
+#: inc/woocommerce-support.php:2145
 #: woocommerce/myaccount/form-login.php:84
 msgid "Username"
 msgstr ""
@@ -590,12 +590,12 @@ msgstr ""
 
 #: bbpress/form-user-login.php:13
 #: bbpress/form-user-login.php:40
-#: inc/woocommerce-support.php:2154
+#: inc/woocommerce-support.php:2163
 msgid "Log In"
 msgstr ""
 
 #: bbpress/form-user-login.php:23
-#: inc/woocommerce-support.php:2142
+#: inc/woocommerce-support.php:2151
 #: woocommerce/myaccount/form-login.php:47
 #: woocommerce/myaccount/form-login.php:98
 msgid "Password"
@@ -759,7 +759,7 @@ msgstr ""
 #: inc/front-page-elements.php:118
 #: inc/front-page-elements.php:253
 #: inc/front-page-elements.php:344
-#: inc/woocommerce-support.php:1458
+#: inc/woocommerce-support.php:1467
 msgid "Edit"
 msgstr ""
 
@@ -856,25 +856,25 @@ msgstr ""
 msgid "Sticky Header Menu"
 msgstr ""
 
-#: functions.php:475
+#: functions.php:494
 msgid "You reached the end"
 msgstr ""
 
-#: functions.php:476
+#: functions.php:495
 msgid "Load more items"
 msgstr ""
 
-#: functions.php:569
+#: functions.php:594
 #: inc/template-tags.php:1056
 #: template-parts/post/content-post.php:66
 msgid "Read More"
 msgstr ""
 
-#: functions.php:584
+#: functions.php:609
 msgid "To view this protected content, enter the password below"
 msgstr ""
 
-#: functions.php:585
+#: functions.php:610
 msgid "Password:"
 msgstr ""
 
@@ -1675,7 +1675,7 @@ msgid "Version"
 msgstr ""
 
 #: inc/admin/class-evolve-plugin-activation.php:2568
-#: inc/woocommerce-support.php:1240
+#: inc/woocommerce-support.php:1249
 msgid "Status"
 msgstr ""
 
@@ -1828,7 +1828,7 @@ msgid "Simple But Very Effective One Page Parallax Feature"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:24
-msgid "Add Many Effective Custom Widgets To Display Your Facebook Page, Twitter And Much More"
+msgid "Add Many Effective Custom Widgets To Display Your Facebook Page, X And Much More"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:24
@@ -3448,11 +3448,11 @@ msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2205
 #: inc/template-tags.php:1175
-msgid "Twitter"
+msgid "X"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2206
-msgid "Insert your Twitter URL"
+msgid "Insert your X URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2214
@@ -4567,7 +4567,7 @@ msgstr ""
 msgid "Bootstrap Slider (ACTIVE)"
 msgstr ""
 
-#: inc/admin/customizer/customizer.php:1259
+#: inc/admin/customizer/customizer.php:1252
 msgid "Upgrade to premium"
 msgstr ""
 
@@ -4845,7 +4845,7 @@ msgid "LinkedIn"
 msgstr ""
 
 #: inc/template-tags.php:1262
-msgid "Share on Twitter"
+msgid "Share on X"
 msgstr ""
 
 #: inc/template-tags.php:1270
@@ -4902,113 +4902,113 @@ msgstr ""
 msgid "Search..."
 msgstr ""
 
-#: inc/woocommerce-support.php:349
-#: inc/woocommerce-support.php:351
+#: inc/woocommerce-support.php:350
 #: inc/woocommerce-support.php:352
 #: inc/woocommerce-support.php:353
 #: inc/woocommerce-support.php:354
 #: inc/woocommerce-support.php:355
 #: inc/woocommerce-support.php:356
+#: inc/woocommerce-support.php:357
 msgid "Sort by"
 msgstr ""
 
-#: inc/woocommerce-support.php:349
-#: inc/woocommerce-support.php:351
+#: inc/woocommerce-support.php:350
+#: inc/woocommerce-support.php:352
 msgid "Default order"
 msgstr ""
 
-#: inc/woocommerce-support.php:353
+#: inc/woocommerce-support.php:354
 #: woocommerce/cart/cart.php:35
 #: woocommerce/cart/cart.php:156
 msgid "Price"
 msgstr ""
 
-#: inc/woocommerce-support.php:354
+#: inc/woocommerce-support.php:355
 msgid "Date"
 msgstr ""
 
-#: inc/woocommerce-support.php:355
+#: inc/woocommerce-support.php:356
 msgid "Popularity"
 msgstr ""
 
-#: inc/woocommerce-support.php:356
+#: inc/woocommerce-support.php:357
 msgid "Rating"
 msgstr ""
 
-#: inc/woocommerce-support.php:361
-#: inc/woocommerce-support.php:363
+#: inc/woocommerce-support.php:362
 #: inc/woocommerce-support.php:364
 #: inc/woocommerce-support.php:365
+#: inc/woocommerce-support.php:366
 msgid "Show"
 msgstr ""
 
-#: inc/woocommerce-support.php:361
+#: inc/woocommerce-support.php:362
 msgid " Products"
 msgstr ""
 
-#: inc/woocommerce-support.php:363
 #: inc/woocommerce-support.php:364
 #: inc/woocommerce-support.php:365
+#: inc/woocommerce-support.php:366
 msgid "Products"
 msgstr ""
 
-#: inc/woocommerce-support.php:527
+#: inc/woocommerce-support.php:536
 #: woocommerce/single-product/product-image.php:57
 msgid "Awaiting product image"
 msgstr ""
 
-#: inc/woocommerce-support.php:546
+#: inc/woocommerce-support.php:555
 msgid "Show details"
 msgstr ""
 
-#: inc/woocommerce-support.php:565
-#: inc/woocommerce-support.php:2188
+#: inc/woocommerce-support.php:574
+#: inc/woocommerce-support.php:2197
 msgid "0 items"
 msgstr ""
 
-#: inc/woocommerce-support.php:573
-#: inc/woocommerce-support.php:2196
+#: inc/woocommerce-support.php:582
+#: inc/woocommerce-support.php:2205
 msgid "Your cart is currently empty"
 msgstr ""
 
-#: inc/woocommerce-support.php:584
-#: inc/woocommerce-support.php:2207
+#: inc/woocommerce-support.php:593
+#: inc/woocommerce-support.php:2216
 #, php-format
 msgid "%s item"
 msgid_plural "%s items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/woocommerce-support.php:620
-#: inc/woocommerce-support.php:1153
-#: inc/woocommerce-support.php:2242
+#: inc/woocommerce-support.php:629
+#: inc/woocommerce-support.php:1162
+#: inc/woocommerce-support.php:2251
 msgid "View Cart"
 msgstr ""
 
-#: inc/woocommerce-support.php:623
-#: inc/woocommerce-support.php:2245
+#: inc/woocommerce-support.php:632
+#: inc/woocommerce-support.php:2254
 msgid "Checkout"
 msgstr ""
 
-#: inc/woocommerce-support.php:660
+#: inc/woocommerce-support.php:669
 #, php-format
 msgid "You have %s item in your cart"
 msgid_plural "You have %s items in your cart"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/woocommerce-support.php:706
+#: inc/woocommerce-support.php:715
 #: woocommerce/cart/shipping-calculator.php:27
 msgid "Calculate shipping"
 msgstr ""
 
-#: inc/woocommerce-support.php:711
+#: inc/woocommerce-support.php:720
 msgid "Select a country&hellip;"
 msgstr ""
 
-#: inc/woocommerce-support.php:732
-#: inc/woocommerce-support.php:737
-#: inc/woocommerce-support.php:750
+#: inc/woocommerce-support.php:741
+#: inc/woocommerce-support.php:746
+#: inc/woocommerce-support.php:759
 #: woocommerce/cart/shipping-calculator.php:54
 #: woocommerce/cart/shipping-calculator.php:59
 #: woocommerce/cart/shipping-calculator.php:60
@@ -5017,238 +5017,238 @@ msgstr ""
 msgid "State / County"
 msgstr ""
 
-#: inc/woocommerce-support.php:738
+#: inc/woocommerce-support.php:747
 msgid "Select a state&hellip;"
 msgstr ""
 
-#: inc/woocommerce-support.php:761
+#: inc/woocommerce-support.php:770
 #: woocommerce/cart/shipping-calculator.php:83
 msgid "City"
 msgstr ""
 
-#: inc/woocommerce-support.php:769
+#: inc/woocommerce-support.php:778
 #: woocommerce/cart/shipping-calculator.php:90
 msgid "Postcode / ZIP"
 msgstr ""
 
-#: inc/woocommerce-support.php:774
+#: inc/woocommerce-support.php:783
 msgid "Update Totals"
 msgstr ""
 
-#: inc/woocommerce-support.php:799
+#: inc/woocommerce-support.php:808
 msgid "Have a promotional code?"
 msgstr ""
 
-#: inc/woocommerce-support.php:803
+#: inc/woocommerce-support.php:812
 #: woocommerce/cart/cart.php:202
 msgid "Coupon code"
 msgstr ""
 
-#: inc/woocommerce-support.php:806
+#: inc/woocommerce-support.php:815
 msgid "Apply Coupon"
 msgstr ""
 
-#: inc/woocommerce-support.php:961
+#: inc/woocommerce-support.php:970
 msgid "Billing Address"
 msgstr ""
 
-#: inc/woocommerce-support.php:970
+#: inc/woocommerce-support.php:979
 msgid "Shipping Address"
 msgstr ""
 
-#: inc/woocommerce-support.php:983
+#: inc/woocommerce-support.php:992
 msgid "Additional Information"
 msgstr ""
 
-#: inc/woocommerce-support.php:993
+#: inc/woocommerce-support.php:1002
 msgid "Review &amp; Payment"
 msgstr ""
 
-#: inc/woocommerce-support.php:1074
-#: inc/woocommerce-support.php:1090
+#: inc/woocommerce-support.php:1083
+#: inc/woocommerce-support.php:1099
 msgid "Continue"
 msgstr ""
 
-#: inc/woocommerce-support.php:1124
+#: inc/woocommerce-support.php:1133
 #, php-format
 msgid "Hello, %s"
 msgstr ""
 
-#: inc/woocommerce-support.php:1166
+#: inc/woocommerce-support.php:1175
 msgid "Dashboard"
 msgstr ""
 
-#: inc/woocommerce-support.php:1173
+#: inc/woocommerce-support.php:1182
 msgid "View Downloads"
 msgstr ""
 
-#: inc/woocommerce-support.php:1179
+#: inc/woocommerce-support.php:1188
 msgid "View Orders"
 msgstr ""
 
-#: inc/woocommerce-support.php:1186
+#: inc/woocommerce-support.php:1195
 msgid "Change Address"
 msgstr ""
 
-#: inc/woocommerce-support.php:1192
+#: inc/woocommerce-support.php:1201
 msgid "Edit Account"
 msgstr ""
 
-#: inc/woocommerce-support.php:1198
-#: inc/woocommerce-support.php:2168
+#: inc/woocommerce-support.php:1207
+#: inc/woocommerce-support.php:2177
 msgid "Logout"
 msgstr ""
 
-#: inc/woocommerce-support.php:1219
+#: inc/woocommerce-support.php:1228
 #, php-format
 msgid "Hello %1$s%2$s%3$s (not %2$s? %4$sSign out%5$s)"
 msgstr ""
 
-#: inc/woocommerce-support.php:1225
+#: inc/woocommerce-support.php:1234
 #, php-format
 msgid "From your account dashboard you can view your %1$srecent orders%2$s, manage your %3$sshipping and billing addresses%2$s and %4$sedit your password and account details%2$s."
 msgstr ""
 
-#: inc/woocommerce-support.php:1238
+#: inc/woocommerce-support.php:1247
 msgid "Order"
 msgstr ""
 
-#: inc/woocommerce-support.php:1239
+#: inc/woocommerce-support.php:1248
 msgid "Date "
 msgstr ""
 
-#: inc/woocommerce-support.php:1241
-#: inc/woocommerce-support.php:1740
+#: inc/woocommerce-support.php:1250
+#: inc/woocommerce-support.php:1749
 #: woocommerce/cart/cart-totals.php:100
 #: woocommerce/cart/cart-totals.php:101
 #: woocommerce/cart/cart.php:184
 msgid "Total"
 msgstr ""
 
-#: inc/woocommerce-support.php:1259
+#: inc/woocommerce-support.php:1268
 msgid "Recent orders"
 msgstr ""
 
-#: inc/woocommerce-support.php:1292
+#: inc/woocommerce-support.php:1301
 msgctxt "hash before order number"
 msgid "#"
 msgstr ""
 
-#: inc/woocommerce-support.php:1302
+#: inc/woocommerce-support.php:1311
 #, php-format
 msgid "%1$s for %2$s item"
 msgid_plural "%1$s for %2$s items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/woocommerce-support.php:1309
+#: inc/woocommerce-support.php:1318
 msgid "Pay"
 msgstr ""
 
-#: inc/woocommerce-support.php:1313
+#: inc/woocommerce-support.php:1322
 msgid "View"
 msgstr ""
 
-#: inc/woocommerce-support.php:1317
+#: inc/woocommerce-support.php:1326
 msgid "Cancel"
 msgstr ""
 
-#: inc/woocommerce-support.php:1350
-#: inc/woocommerce-support.php:1401
+#: inc/woocommerce-support.php:1359
+#: inc/woocommerce-support.php:1410
 msgid "Go Shop"
 msgstr ""
 
-#: inc/woocommerce-support.php:1352
+#: inc/woocommerce-support.php:1361
 msgid "No order has been made yet."
 msgstr ""
 
-#: inc/woocommerce-support.php:1371
+#: inc/woocommerce-support.php:1380
 msgid "Available downloads"
 msgstr ""
 
-#: inc/woocommerce-support.php:1384
+#: inc/woocommerce-support.php:1393
 #, php-format
 msgid "%s download remaining"
 msgid_plural "%s downloads remaining"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/woocommerce-support.php:1404
+#: inc/woocommerce-support.php:1413
 msgid "No downloads available yet."
 msgstr ""
 
-#: inc/woocommerce-support.php:1423
+#: inc/woocommerce-support.php:1432
 msgid "My address"
 msgstr ""
 
-#: inc/woocommerce-support.php:1430
-#: inc/woocommerce-support.php:1436
-#: inc/woocommerce-support.php:1523
-#: inc/woocommerce-support.php:1897
+#: inc/woocommerce-support.php:1439
+#: inc/woocommerce-support.php:1445
+#: inc/woocommerce-support.php:1532
+#: inc/woocommerce-support.php:1906
 msgid "Billing address"
 msgstr ""
 
-#: inc/woocommerce-support.php:1431
-#: inc/woocommerce-support.php:1580
-#: inc/woocommerce-support.php:1914
+#: inc/woocommerce-support.php:1440
+#: inc/woocommerce-support.php:1589
+#: inc/woocommerce-support.php:1923
 msgid "Shipping address"
 msgstr ""
 
-#: inc/woocommerce-support.php:1442
+#: inc/woocommerce-support.php:1451
 msgid "The following addresses will be used on the checkout page by default."
 msgstr ""
 
-#: inc/woocommerce-support.php:1477
+#: inc/woocommerce-support.php:1486
 msgid "You have not set up this type of address yet"
 msgstr ""
 
-#: inc/woocommerce-support.php:1537
-#: inc/woocommerce-support.php:1594
+#: inc/woocommerce-support.php:1546
+#: inc/woocommerce-support.php:1603
 msgid "Save Address"
 msgstr ""
 
-#: inc/woocommerce-support.php:1666
+#: inc/woocommerce-support.php:1675
 msgid "Edit account"
 msgstr ""
 
-#: inc/woocommerce-support.php:1685
+#: inc/woocommerce-support.php:1694
 msgid "This will be how your name will be displayed in the account section and in reviews"
 msgstr ""
 
-#: inc/woocommerce-support.php:1685
+#: inc/woocommerce-support.php:1694
 msgid "This will be how your name will be displayed in the account section"
 msgstr ""
 
-#: inc/woocommerce-support.php:1688
+#: inc/woocommerce-support.php:1697
 #: woocommerce/myaccount/form-login.php:91
 msgid "Email address"
 msgstr ""
 
-#: inc/woocommerce-support.php:1693
+#: inc/woocommerce-support.php:1702
 msgid "Password Change"
 msgstr ""
 
-#: inc/woocommerce-support.php:1696
+#: inc/woocommerce-support.php:1705
 msgid "Current Password (leave blank to leave unchanged)"
 msgstr ""
 
-#: inc/woocommerce-support.php:1700
+#: inc/woocommerce-support.php:1709
 msgid "New Password (leave blank to leave unchanged)"
 msgstr ""
 
-#: inc/woocommerce-support.php:1704
+#: inc/woocommerce-support.php:1713
 msgid "Confirm New Password"
 msgstr ""
 
-#: inc/woocommerce-support.php:1711
+#: inc/woocommerce-support.php:1720
 msgid "Save changes"
 msgstr ""
 
-#: inc/woocommerce-support.php:1733
+#: inc/woocommerce-support.php:1742
 msgid "Order details"
 msgstr ""
 
-#: inc/woocommerce-support.php:1738
+#: inc/woocommerce-support.php:1747
 #: woocommerce/cart/cart.php:34
 #: woocommerce/cart/cart.php:116
 #: woocommerce/checkout/review-order.php:26
@@ -5256,7 +5256,7 @@ msgid "Product"
 msgstr ""
 
 #. translators: %s: Quantity.
-#: inc/woocommerce-support.php:1739
+#: inc/woocommerce-support.php:1748
 #: woocommerce/cart/cart.php:36
 #: woocommerce/cart/cart.php:162
 #: woocommerce/global/quantity-input.php:29
@@ -5264,42 +5264,42 @@ msgstr ""
 msgid "Quantity"
 msgstr ""
 
-#: inc/woocommerce-support.php:1805
+#: inc/woocommerce-support.php:1814
 #, php-format
 msgid "Download file%s"
 msgstr ""
 
-#: inc/woocommerce-support.php:1864
+#: inc/woocommerce-support.php:1873
 msgid "Customer details"
 msgstr ""
 
-#: inc/woocommerce-support.php:1870
+#: inc/woocommerce-support.php:1879
 msgid "Note:"
 msgstr ""
 
-#: inc/woocommerce-support.php:1873
+#: inc/woocommerce-support.php:1882
 msgid "Email:"
 msgstr ""
 
-#: inc/woocommerce-support.php:1876
+#: inc/woocommerce-support.php:1885
 msgid "Telephone:"
 msgstr ""
 
-#: inc/woocommerce-support.php:1902
-#: inc/woocommerce-support.php:1919
+#: inc/woocommerce-support.php:1911
+#: inc/woocommerce-support.php:1928
 #: inc/woocommerce-templates.php:107
 msgid "N/A"
 msgstr ""
 
-#: inc/woocommerce-support.php:2103
+#: inc/woocommerce-support.php:2112
 msgid "Cart"
 msgstr ""
 
-#: inc/woocommerce-support.php:2124
+#: inc/woocommerce-support.php:2133
 msgid "My Account"
 msgstr ""
 
-#: inc/woocommerce-support.php:2149
+#: inc/woocommerce-support.php:2158
 msgid "Remember Me"
 msgstr ""
 
