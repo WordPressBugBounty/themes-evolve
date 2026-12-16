@@ -186,7 +186,9 @@ if ( ! function_exists( 'evolve_get_render_callback' ) ) {
 			--------------------------------------- */
 
 		if ( $option_name == 'evl_fp_custom_content_editor' ) {
-			return get_theme_mod( $option_name, '' );
+			$evolve_custom_content = get_theme_mod( $option_name, '' );
+
+			return function_exists( 'evolve_custom_content_html' ) ? evolve_custom_content_html( $evolve_custom_content ) : $evolve_custom_content;
 		}
 
 		/*

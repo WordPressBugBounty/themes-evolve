@@ -2237,6 +2237,15 @@ if ( ! function_exists( 'evolve_customizer_options' ) ) {
 						)
 					),
 					array(
+						'id'       => 'evl_vimeo',
+						'title'    => esc_attr__( 'Vimeo', 'evolve' ),
+						'subtitle' => esc_attr__( 'Insert your Vimeo URL', 'evolve' ),
+						'type'     => 'text',
+						'required' => array(
+							array( 'evl_social_links', '=', '1' )
+						)
+					),
+					array(
 						'id'       => 'evl_flickr',
 						'title'    => esc_attr__( 'Flickr', 'evolve' ),
 						'subtitle' => esc_attr__( 'Insert your Flickr URL', 'evolve' ),
@@ -2249,15 +2258,6 @@ if ( ! function_exists( 'evolve_customizer_options' ) ) {
 						'id'       => 'evl_linkedin',
 						'title'    => esc_attr__( 'Linkedin', 'evolve' ),
 						'subtitle' => esc_attr__( 'Insert your Linkedin profile URL', 'evolve' ),
-						'type'     => 'text',
-						'required' => array(
-							array( 'evl_social_links', '=', '1' )
-						)
-					),
-					array(
-						'id'       => 'evl_googleplus',
-						'title'    => esc_attr__( 'Google Plus', 'evolve' ),
-						'subtitle' => esc_attr__( 'Insert your Google Plus profile URL', 'evolve' ),
 						'type'     => 'text',
 						'required' => array(
 							array( 'evl_social_links', '=', '1' )
@@ -4871,6 +4871,13 @@ if ( ! function_exists( 'evolve_customizer_options' ) ) {
 						'id'       => 'evl_google_fonts',
 						'title'    => esc_attr__( 'Disable Google Fonts Library', 'evolve' ),
 						'subtitle' => esc_attr__( 'Check the box to disable the Google Fonts library on the front end', 'evolve' ),
+						'type'     => 'checkbox',
+						'default'  => '0'
+					),
+					array(
+						'id'       => 'evl_google_fonts_local',
+						'title'    => esc_attr__( 'Load Google Fonts From This Website', 'evolve' ),
+						'subtitle' => esc_attr__( 'Check the box to store the Google Fonts files on this website and load them from here. Your visitors then make no connection to Google to get the fonts', 'evolve' ),
 						'type'     => 'checkbox',
 						'default'  => '0'
 					),

@@ -86,7 +86,7 @@ if ( ! class_exists( 'Evolve_Admin' ) ) {
             <div class="theme-info-container">
                 <div class="theme-info-row">
                     <div class="theme-info-col about-text">
-						<?php echo wp_kses_post( $evolve_theme_description ); ?>
+						<?php echo wp_kses_post( wp_get_theme()->display( 'Description' ) ); ?>
 
                         <p>
                             <a href="<?php echo esc_url( 'https://theme4press.com/evolve-multipurpose-wordpress-theme/?utm_source=evolve-about&utm_medium=theme-homepage-link&utm_campaign=theme-info' ); ?>"

@@ -435,9 +435,41 @@ encrypted-media; gyroscope; picture-in-picture\"
 	));
 }
 
+if ( ! function_exists( 'evolve_custom_content_html' ) ) {
+	/**
+	 * Front page Custom Content: YouTube addresses become videos, shortcodes are run.
+	 * Shortcodes are set aside first, so an address inside a shortcode is left to the shortcode.
+	 */
+	function evolve_custom_content_html( $content ) {
+		$content    = (string) $content;
+		$shortcodes = array();
+
+		if ( strpos( $content, '[' ) !== false ) {
+			$content = preg_replace_callback(
+				'/' . get_shortcode_regex() . '/',
+				function ( $match ) use ( &$shortcodes ) {
+					$key                = '<!--evolve-shortcode-' . count( $shortcodes ) . '-->';
+					$shortcodes[ $key ] = $match[0];
+
+					return $key;
+				},
+				$content
+			);
+		}
+
+		$content = evolve_convertYoutube( $content );
+
+		foreach ( $shortcodes as $key => $shortcode ) {
+			$content = str_replace( $key, do_shortcode( $shortcode ), $content );
+		}
+
+		return $content;
+	}
+}
+
 if ( ! function_exists( 'evolve_custom_content' ) ) {
 	function evolve_custom_content() {
-		$content =  evolve_convertYoutube(evolve_theme_mod( "evl_fp_custom_content_editor", '' ));
+		$content = evolve_custom_content_html( evolve_theme_mod( "evl_fp_custom_content_editor", '' ) );
 
 		$html = '';
 

@@ -846,30 +846,28 @@ if ( ! class_exists( 'evolve_Kirki' ) ) {
 		}
 
 		static function google_webfont_url( $fonts ) {
-			$link    = "";
-			$subsets = array();
+			// One entry per family with each weight once: many settings use the same font.
+			$families = array();
+			$subsets  = array();
 			if ( $fonts ) {
-				foreach ( $fonts as $family => $font ) {
-					// if( !isset($font['google']) || $font['google'] != 1 ){
-					// continue;
-					// }
+				foreach ( $fonts as $font ) {
 					if ( ! isset( $font['font-family'] ) || $font['font-family'] == '' ) {
 						continue;
 					}
 					$family = $font['font-family'];
-					if ( ( $link != "" ) ) {
-						$link .= "|"; // Append a new font to the string
+					if ( ! isset( $families[ $family ] ) ) {
+						$families[ $family ] = array();
 					}
-					$link .= $family;
 
-					// if ( isset( $font['font-style'] ) && ( $font['font-style'] != '' ) ) {
-					// $link .= ':'.$font['font-style'];
-					// }
 					if ( isset( $font['font-weight'] ) && ( $font['font-weight'] != '' ) ) {
-						$link .= ':' . $font['font-weight'];
+						$style = (string) $font['font-weight'];
+					} elseif ( isset( $font['variant'] ) && ( $font['variant'] != '' ) ) {
+						$style = (string) $font['variant'];
+					} else {
+						$style = '400';
 					}
-					if ( isset( $font['variant'] ) && ( $font['variant'] != '' ) ) {
-						$link .= ':' . $font['variant'];
+					if ( ! in_array( $style, $families[ $family ], true ) ) {
+						$families[ $family ][] = $style;
 					}
 
 					if ( isset( $font['subset'] ) ) {
@@ -880,13 +878,20 @@ if ( ! class_exists( 'evolve_Kirki' ) ) {
 						}
 					}
 				}
-
-				if ( isset( $subsets ) && count( $subsets ) ) {
-					$link .= "&subset=" . implode( ',', $subsets );
-				}
 			}
 
-			return '//fonts.googleapis.com/css?family=' . str_replace( '|', '|', $link );
+			$link = array();
+			foreach ( $families as $family => $styles ) {
+				$link[] = $family . ':' . implode( ',', $styles );
+			}
+			$link = implode( '|', $link );
+
+			if ( count( $subsets ) ) {
+				$link .= "&subset=" . implode( ',', $subsets );
+			}
+
+			// Text stays visible in the fallback font while the web font loads.
+			return '//fonts.googleapis.com/css?family=' . $link . '&display=swap';
 		}
 
 		static function call_kirki_from_old_field( $array_items, $section = 'kirki_frontpage-content-boxes-tab', $setting = 'kirki_evolve_options' ) {
@@ -1102,12 +1107,38 @@ if ( ! is_customize_preview() ) {
 
 			$protocol = is_ssl() ? "https:" : "http:";
 			global $evolve_list_google_fonts;
+			// Fonts stored on this website: nothing is loaded from Google, also not when the files are missing.
+			if ( function_exists( 'evolve_local_fonts_enabled' ) && evolve_local_fonts_enabled() ) {
+				$local_fonts = evolve_local_fonts_stylesheet( 'https:' . evolve_Kirki::google_webfont_url( $evolve_list_google_fonts ) );
+				if ( $local_fonts ) {
+					wp_register_style( 'evolve-google-fonts', $local_fonts, array() );
+					wp_enqueue_style( 'evolve-google-fonts' );
+				}
+
+				return;
+			}
+
 			wp_register_style( 'evolve-google-fonts', $protocol . evolve_Kirki::google_webfont_url( $evolve_list_google_fonts ), '' );
 			wp_enqueue_style( 'evolve-google-fonts' );
 		}
 	}
 
 	add_action( 'get_footer', 'evolve_enqueue_google_fonts' );
+
+	// Open the connection to the Google Fonts file server early: the font stylesheet itself is loaded in the footer.
+	if ( ! function_exists( 'evolve_google_fonts_resource_hints' ) ) {
+		function evolve_google_fonts_resource_hints( $urls, $relation_type ) {
+			if ( 'preconnect' === $relation_type && evolve_theme_mod( 'evl_google_fonts', '0' ) != "1" && evolve_theme_mod( 'evl_google_fonts_local', '0' ) != "1" ) {
+				$urls[] = array(
+					'href' => 'https://fonts.gstatic.com',
+					'crossorigin',
+				);
+			}
+
+			return $urls;
+		}
+	}
+	add_filter( 'wp_resource_hints', 'evolve_google_fonts_resource_hints', 10, 2 );
 }
 
 /*

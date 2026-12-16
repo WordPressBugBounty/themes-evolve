@@ -9180,3 +9180,5 @@ if (evolve_js_local_vars.footer_reveal === '1') {
     });
 
 }
+/* Keyboard: Enter and Space open the menu toggles that are not real buttons */
+document.addEventListener("keydown",function(e){var t=e.target;if((e.key==="Enter"||e.key===" "||e.key==="Spacebar")&&t&&t.tagName==="DIV"&&t.getAttribute("role")==="button"&&/(^|\s)navbar-toggler(\s|$)/.test(t.className)){e.preventDefault();t.click();}});

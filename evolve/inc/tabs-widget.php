@@ -53,7 +53,7 @@ class evolve_Tabs_Widget extends WP_Widget {
 
 			<?php if ( $show_popular_posts == 'true' ): ?>
 
-                <li class="flex-sm-fill text-center nav-item"><a class="nav-link" id="popular-tab" data-toggle="tab"
+                <li class="flex-sm-fill text-center nav-item" role="presentation"><a class="nav-link" id="popular-tab" data-toggle="tab"
                                                                  role="tab"
                                                                  href="#tab-popular"
                                                                  aria-controls="popular"><?php esc_html_e( 'Popular', 'evolve' ); ?></a>
@@ -62,7 +62,7 @@ class evolve_Tabs_Widget extends WP_Widget {
 			<?php endif;
 			if ( $show_recent_posts == 'true' ): ?>
 
-                <li class="flex-sm-fill text-center nav-item"><a class="nav-link" id="recent-tab" data-toggle="tab"
+                <li class="flex-sm-fill text-center nav-item" role="presentation"><a class="nav-link" id="recent-tab" data-toggle="tab"
                                                                  role="tab" href="#tab-recent"
                                                                  aria-controls="recent"><?php esc_html_e( 'Recent', 'evolve' ); ?></a>
                 </li>
@@ -70,7 +70,7 @@ class evolve_Tabs_Widget extends WP_Widget {
 			<?php endif;
 			if ( $show_comments == 'true' ): ?>
 
-                <li class="flex-sm-fill text-center nav-item"><a class="nav-link" id="comments-tab" data-toggle="tab"
+                <li class="flex-sm-fill text-center nav-item" role="presentation"><a class="nav-link" id="comments-tab" data-toggle="tab"
                                                                  role="tab"
                                                                  href="#tab-comments"
                                                                  aria-controls="comments"><?php esc_html_e( 'Comments', 'evolve' ); ?></a>
@@ -103,7 +103,7 @@ class evolve_Tabs_Widget extends WP_Widget {
 									<?php if ( has_post_thumbnail() ): ?>
 
                                         <div class="image">
-                                            <a href="<?php the_permalink(); ?>">
+                                            <a href="<?php the_permalink(); ?>" aria-label="<?php the_title_attribute(); ?>">
 												<?php the_post_thumbnail( 'evolve-tabs-img', array(
 													'itemprop' => 'image',
 													'class'    => 'rounded-circle'
@@ -149,7 +149,7 @@ class evolve_Tabs_Widget extends WP_Widget {
 									<?php if ( has_post_thumbnail() ): ?>
 
                                         <div class="image">
-                                            <a href="<?php the_permalink(); ?>">
+                                            <a href="<?php the_permalink(); ?>" aria-label="<?php the_title_attribute(); ?>">
 												<?php the_post_thumbnail( 'evolve-tabs-img', array(
 													'itemprop' => 'image',
 													'class'    => 'rounded-circle'

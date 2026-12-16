@@ -76,7 +76,7 @@ if ( comments_open() ) :
 
 	$evolve_comments_args = array(
 		'class_submit'  => 'btn',
-		'comment_field' => '<p class="comment-form-comment"><textarea id="comment" name="comment" class="form-control" cols="45" rows="8" aria-required="true"></textarea></p>',
+		'comment_field' => '<p class="comment-form-comment"><textarea id="comment" name="comment" class="form-control" cols="45" rows="8" aria-required="true" aria-label="' . esc_attr_x( 'Comment', 'noun' ) . '"></textarea></p>',
 
 	);
 	comment_form( $evolve_comments_args );

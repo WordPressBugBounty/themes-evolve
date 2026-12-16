@@ -1,6 +1,16 @@
 === Changelog ===
 
 
+Version  4.4.0
+Date:       15/12/26
+
+- New: load Google Fonts from your own website (Customize > Extra Settings > Load Google Fonts From This Website). The font files are stored in the uploads folder and your visitors make no connection to Google to get them. Off by default
+- New: Vimeo in the social links. It replaces the Google Plus field, which never showed a link on the site (Google Plus is closed)
+- New: shortcodes now work in the Custom Content of the front page builder
+- Speed: the Google Fonts address asks for each font and weight once instead of repeating them, text stays visible while the fonts load, and the connection to the font server opens early. The fonts themselves are unchanged
+- Accessibility: names for the social and share links, the search form and the comment field; the main content and the menus are marked for screen readers; the sticky and cart menu buttons work with the keyboard; the search form no longer forces its place in the tab order. No change in appearance
+- Fixed: the "translation loading was triggered too early" notice on WordPress 6.7 and newer
+
 Version  4.3.12
 Date:       29/11/26
 

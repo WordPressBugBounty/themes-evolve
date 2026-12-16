@@ -71,9 +71,9 @@ if ( ! function_exists( 'evolve_menu' ) ) {
 		$menu = '';
 
 		if ( evolve_theme_mod( 'evl_header_type', 'none' ) == "h1" ) {
-			$menu .= '<nav class="navbar navbar-expand-md main-menu mt-3 mt-md-0 order-3 col-sm-11' . ( evolve_theme_mod( 'evl_searchbox', true ) ? ' col-md-8' : ' col-md-9' ) . '">';
+			$menu .= '<nav aria-label="' . esc_attr__( "Primary", "evolve" ) . '" class="navbar navbar-expand-md main-menu mt-3 mt-md-0 order-3 col-sm-11' . ( evolve_theme_mod( 'evl_searchbox', true ) ? ' col-md-8' : ' col-md-9' ) . '">';
 		} else {
-			$menu .= '<nav class="navbar navbar-expand-md main-menu mr-auto col-12 col-sm">';
+			$menu .= '<nav aria-label="' . esc_attr__( "Primary", "evolve" ) . '" class="navbar navbar-expand-md main-menu mr-auto col-12 col-sm">';
 		}
 
 		$menu .= '<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#primary-menu" aria-controls="primary-menu" aria-expanded="false" aria-label="' . __( "Primary", "evolve" ) . '">
@@ -197,14 +197,14 @@ add_action( 'evolve_before_post_title', 'evolve_blog_title', 15 );
 if ( ! function_exists( 'evolve_primary_container_open' ) ) {
 	function evolve_primary_container_open() {
 		if ( ( is_home() && ! is_front_page() ) || ( is_front_page() && evolve_theme_mod( 'evl_front_elements_content_display', 'above' ) != 'above' ) ) {
-			echo '<div id="primary" class="' . evolve_layout_class( $type = 1 ) . '">';
+			echo '<div id="primary" role="main" class="' . evolve_layout_class( $type = 1 ) . '">';
 		} elseif ( is_404() ) {
-			echo '<div id="primary" class="col mb-5">';
+			echo '<div id="primary" role="main" class="col mb-5">';
 		} elseif ( ( function_exists( 'is_buddypress' ) && is_buddypress() ) || ( class_exists( 'bbPress' ) && is_bbpress() ) ) {
-			echo '<div id="primary" class="' . evolve_layout_class( $type = 2 ) . '">';
+			echo '<div id="primary" role="main" class="' . evolve_layout_class( $type = 2 ) . '">';
 		} elseif ( ( is_home() && ! is_front_page() ) || is_front_page() && evolve_theme_mod( 'evl_front_elements_content_display', 'above' ) == 'above' ) {
 		} else {
-			echo '<div id="primary" class="' . evolve_layout_class( $type = 1 ) . '">';
+			echo '<div id="primary" role="main" class="' . evolve_layout_class( $type = 1 ) . '">';
 		}
 	}
 }
@@ -1529,7 +1529,7 @@ if ( ! function_exists( 'evolve_front_page_builder' ) ) {
                             <div class="content">
                             <div class="container">
                             <div class="row">
-                            <div id="primary" class="<?php echo evolve_layout_class( $type = 1 ); ?>">
+                            <div id="primary" role="main" class="<?php echo evolve_layout_class( $type = 1 ); ?>">
 						<?php }
 
 						evolve_blog_page_content();

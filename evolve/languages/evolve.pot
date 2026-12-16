@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: evolve 4.3.12\n"
+"Project-Id-Version: evolve 4.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/evolve\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-29T16:35:57+00:00\n"
+"POT-Creation-Date: 2026-12-13T23:18:15+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: evolve\n"
@@ -183,7 +183,7 @@ msgstr ""
 #: bbpress/form-topic-merge.php:106
 #: bbpress/form-topic-split.php:111
 #: bbpress/form-topic.php:251
-#: functions.php:610
+#: functions.php:611
 #: woocommerce/single-product-reviews.php:81
 msgid "Submit"
 msgstr ""
@@ -848,37 +848,37 @@ msgstr ""
 msgid "Comments are closed"
 msgstr ""
 
-#: functions.php:172
+#: functions.php:173
 msgid "Primary Menu"
 msgstr ""
 
-#: functions.php:173
+#: functions.php:174
 msgid "Sticky Header Menu"
 msgstr ""
 
-#: functions.php:494
+#: functions.php:495
 msgid "You reached the end"
 msgstr ""
 
-#: functions.php:495
+#: functions.php:496
 msgid "Load more items"
 msgstr ""
 
-#: functions.php:594
+#: functions.php:595
 #: inc/template-tags.php:1056
 #: template-parts/post/content-post.php:66
 msgid "Read More"
 msgstr ""
 
-#: functions.php:609
+#: functions.php:610
 msgid "To view this protected content, enter the password below"
 msgstr ""
 
-#: functions.php:610
+#: functions.php:611
 msgid "Password:"
 msgstr ""
 
-#: header.php:19
+#: header.php:18
 msgid "Skip to main content"
 msgstr ""
 
@@ -2017,7 +2017,7 @@ msgstr ""
 #: inc/admin/customizer/customizer-options.php:3578
 #: inc/admin/customizer/customizer-options.php:3866
 #: inc/admin/customizer/customizer-options.php:4152
-#: inc/admin/customizer/customizer.php:1049
+#: inc/admin/customizer/customizer.php:1054
 msgid "Enabled"
 msgstr ""
 
@@ -2056,7 +2056,7 @@ msgstr ""
 #: inc/admin/customizer/customizer-options.php:3867
 #: inc/admin/customizer/customizer-options.php:4153
 #: inc/admin/customizer/customizer-options.php:4856
-#: inc/admin/customizer/customizer.php:1050
+#: inc/admin/customizer/customizer.php:1055
 msgid "Disabled"
 msgstr ""
 
@@ -3484,31 +3484,32 @@ msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2241
 #: inc/template-tags.php:1206
-msgid "Flickr"
+msgid "Vimeo"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2242
-msgid "Insert your Flickr URL"
+msgid "Insert your Vimeo URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2250
-msgid "Linkedin"
+#: inc/template-tags.php:1214
+msgid "Flickr"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2251
-msgid "Insert your Linkedin profile URL"
+msgid "Insert your Flickr URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2259
-msgid "Google Plus"
+msgid "Linkedin"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2260
-msgid "Insert your Google Plus profile URL"
+msgid "Insert your Linkedin profile URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2268
-#: inc/template-tags.php:1222
+#: inc/template-tags.php:1230
 msgid "Pinterest"
 msgstr ""
 
@@ -3517,7 +3518,7 @@ msgid "Insert your Pinterest profile URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2277
-#: inc/template-tags.php:1230
+#: inc/template-tags.php:1238
 msgid "Tumblr"
 msgstr ""
 
@@ -4491,39 +4492,47 @@ msgid "Check the box to disable the Google Fonts library on the front end"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:4879
-msgid "Disable Font Awesome"
+msgid "Load Google Fonts From This Website"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:4880
-msgid "Check the box to disable Font Awesome"
+msgid "Check the box to store the Google Fonts files on this website and load them from here. Your visitors then make no connection to Google to get the fonts"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:4886
-msgid "Disable Font Awesome Conversion From Version 4 to 5"
+msgid "Disable Font Awesome"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:4887
+msgid "Check the box to disable Font Awesome"
+msgstr ""
+
+#: inc/admin/customizer/customizer-options.php:4893
+msgid "Disable Font Awesome Conversion From Version 4 to 5"
+msgstr ""
+
+#: inc/admin/customizer/customizer-options.php:4894
 msgid "Check the box to disable Font Awesome conversion from version 4 to 5 if you update the icons manually"
 msgstr ""
 
-#: inc/admin/customizer/customizer-options.php:4896
+#: inc/admin/customizer/customizer-options.php:4903
 msgid "Move jQuery To The Header"
 msgstr ""
 
-#: inc/admin/customizer/customizer-options.php:4897
+#: inc/admin/customizer/customizer-options.php:4904
 msgid "Check the box to move the jQuery library to the header area (decreases page speed rating, improves some plugin's compatibility"
 msgstr ""
 
-#: inc/admin/customizer/customizer-options.php:4913
-#: inc/admin/customizer/customizer-options.php:4930
+#: inc/admin/customizer/customizer-options.php:4920
+#: inc/admin/customizer/customizer-options.php:4937
 msgid "Import Pre-built Demos"
 msgstr ""
 
-#: inc/admin/customizer/customizer-options.php:4919
+#: inc/admin/customizer/customizer-options.php:4926
 msgid "Browse and Import Demos"
 msgstr ""
 
-#: inc/admin/customizer/customizer-options.php:4936
+#: inc/admin/customizer/customizer-options.php:4943
 msgid "Install Demo Awesome Plugin"
 msgstr ""
 
@@ -4567,7 +4576,7 @@ msgstr ""
 msgid "Bootstrap Slider (ACTIVE)"
 msgstr ""
 
-#: inc/admin/customizer/customizer.php:1252
+#: inc/admin/customizer/customizer.php:1283
 msgid "Upgrade to premium"
 msgstr ""
 
@@ -4686,6 +4695,45 @@ msgstr ""
 msgid "Counter circles element will be displayed here"
 msgstr ""
 
+#: inc/local-fonts.php:49
+msgid "The uploads folder of this website is not available."
+msgstr ""
+
+#: inc/local-fonts.php:97
+#: inc/local-fonts.php:133
+#: inc/local-fonts.php:148
+#, php-format
+msgid "The folder %s is not writable."
+msgstr ""
+
+#: inc/local-fonts.php:106
+#, php-format
+msgid "This server could not reach Google Fonts: %s"
+msgstr ""
+
+#: inc/local-fonts.php:110
+#, php-format
+msgid "Google Fonts answered with an error (%s). Check the fonts selected in the Customizer."
+msgstr ""
+
+#: inc/local-fonts.php:114
+msgid "Google Fonts sent no font files."
+msgstr ""
+
+#: inc/local-fonts.php:128
+#, php-format
+msgid "This server could not download a font file: %s"
+msgstr ""
+
+#: inc/local-fonts.php:144
+msgid "Google Fonts sent a stylesheet that can not be stored."
+msgstr ""
+
+#: inc/local-fonts.php:169
+#, php-format
+msgid "Google Fonts could not be stored on this website: %s Your website shows a fallback font and loads nothing from Google. The download is tried again after you save the Customizer."
+msgstr ""
+
 #: inc/support.php:116
 msgid ""
 "You are using our Evolve theme for a while now and we hope you love it! If you do, we would really appreciate a 5-star rating on WordPress.org. \n"
@@ -4764,6 +4812,8 @@ msgstr ""
 msgid "Show comments"
 msgstr ""
 
+#: inc/template-functions.php:74
+#: inc/template-functions.php:76
 #: inc/template-functions.php:79
 msgid "Primary"
 msgstr ""
@@ -4782,12 +4832,16 @@ msgid "Search"
 msgstr ""
 
 #: inc/template-tags.php:88
+#: searchform.php:11
 #: searchform.php:12
 msgid "Type your search"
 msgstr ""
 
+#: inc/template-tags.php:127
 #: inc/template-tags.php:128
+#: inc/template-tags.php:141
 #: inc/template-tags.php:142
+#: inc/template-tags.php:155
 #: inc/template-tags.php:156
 msgid "Sticky"
 msgstr ""
@@ -4840,27 +4894,27 @@ msgstr ""
 msgid "Oops, no posts to display! Please check your Post Slider Category Name(s) settings"
 msgstr ""
 
-#: inc/template-tags.php:1214
+#: inc/template-tags.php:1222
 msgid "LinkedIn"
 msgstr ""
 
-#: inc/template-tags.php:1262
+#: inc/template-tags.php:1270
 msgid "Share on X"
 msgstr ""
 
-#: inc/template-tags.php:1270
+#: inc/template-tags.php:1278
 msgid "Share on Facebook"
 msgstr ""
 
-#: inc/template-tags.php:1277
+#: inc/template-tags.php:1285
 msgid "Share on Pinterest"
 msgstr ""
 
-#: inc/template-tags.php:1284
+#: inc/template-tags.php:1292
 msgid "Share by Email"
 msgstr ""
 
-#: inc/template-tags.php:1291
+#: inc/template-tags.php:1299
 msgid "More options"
 msgstr ""
 
@@ -5291,6 +5345,7 @@ msgstr ""
 msgid "N/A"
 msgstr ""
 
+#: inc/woocommerce-support.php:2108
 #: inc/woocommerce-support.php:2112
 msgid "Cart"
 msgstr ""

@@ -124,8 +124,8 @@ if ( ! function_exists( 'evolve_sticky_header_open' ) ) {
 			echo '</div></div>';
 		}
 		if ( has_nav_menu( 'sticky_navigation' ) ) {
-			echo '<nav class="navbar navbar-expand-md col' . ( ( ( evolve_logo_position() == 'disable' && evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) || evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) ? " pl-0" : "" ) . '">
-			                    <div class="navbar-toggler" data-toggle="collapse" data-target="#sticky-menu" aria-controls="primary-menu" aria-expanded="false" aria-label="' . __( "Sticky", "evolve" ) . '">
+			echo '<nav aria-label="' . esc_attr__( "Sticky", "evolve" ) . '" class="navbar navbar-expand-md col' . ( ( ( evolve_logo_position() == 'disable' && evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) || evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) ? " pl-0" : "" ) . '">
+			                    <div class="navbar-toggler" role="button" tabindex="0" data-toggle="collapse" data-target="#sticky-menu" aria-controls="sticky-menu" aria-expanded="false" aria-label="' . __( "Sticky", "evolve" ) . '">
                                     <span class="navbar-toggler-icon-svg"></span>
                                 </div><div id="sticky-menu" class="collapse navbar-collapse" data-hover="dropdown" data-animations="fadeInUp fadeInDown fadeInDown fadeInDown">';
 			wp_nav_menu( array(
@@ -138,8 +138,8 @@ if ( ! function_exists( 'evolve_sticky_header_open' ) ) {
 			) );
 			echo '</div></nav>';
 		} elseif ( has_nav_menu( 'primary-menu' ) ) {
-			echo '<nav class="navbar navbar-expand-md col' . ( ( ( evolve_logo_position() == 'disable' && evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) || evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) ? " pl-0" : "" ) . '">
-                                <div class="navbar-toggler" data-toggle="collapse" data-target="#sticky-menu" aria-controls="primary-menu" aria-expanded="false" aria-label="' . __( "Sticky", "evolve" ) . '">
+			echo '<nav aria-label="' . esc_attr__( "Sticky", "evolve" ) . '" class="navbar navbar-expand-md col' . ( ( ( evolve_logo_position() == 'disable' && evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) || evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) ? " pl-0" : "" ) . '">
+                                <div class="navbar-toggler" role="button" tabindex="0" data-toggle="collapse" data-target="#sticky-menu" aria-controls="sticky-menu" aria-expanded="false" aria-label="' . __( "Sticky", "evolve" ) . '">
                                     <span class="navbar-toggler-icon-svg"></span>
                                 </div><div id="sticky-menu" class="collapse navbar-collapse" data-hover="dropdown" data-animations="fadeInUp fadeInDown fadeInDown fadeInDown">';
 			wp_nav_menu( array(
@@ -152,8 +152,8 @@ if ( ! function_exists( 'evolve_sticky_header_open' ) ) {
 			) );
 			echo '</div></nav>';
 		} else {
-			echo '<nav class="navbar navbar-expand-md col' . ( ( ( evolve_logo_position() == 'disable' && evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) || evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) ? " pl-0" : "" ) . '">
-                                <div class="navbar-toggler" data-toggle="collapse" data-target="#sticky-menu" aria-controls="primary-menu" aria-expanded="false" aria-label="' . __( "Sticky", "evolve" ) . '">
+			echo '<nav aria-label="' . esc_attr__( "Sticky", "evolve" ) . '" class="navbar navbar-expand-md col' . ( ( ( evolve_logo_position() == 'disable' && evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) || evolve_theme_mod( 'evl_blog_title', '0' ) == '1' ) ? " pl-0" : "" ) . '">
+                                <div class="navbar-toggler" role="button" tabindex="0" data-toggle="collapse" data-target="#sticky-menu" aria-controls="sticky-menu" aria-expanded="false" aria-label="' . __( "Sticky", "evolve" ) . '">
                                     <span class="navbar-toggler-icon-svg"></span>
                                 </div><div id="sticky-menu" class="collapse navbar-collapse" data-hover="dropdown" data-animations="fadeInUp fadeInDown fadeInDown fadeInDown">';
 
@@ -1117,10 +1117,10 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 		$newsletter = evolve_theme_mod( 'evl_newsletter', '' );
 		$facebook   = evolve_theme_mod( 'evl_facebook', '' );
 		$twitter_id = evolve_theme_mod( 'evl_twitter_id', '' );
-		$googleplus = evolve_theme_mod( 'evl_googleplus', '' );
 		$instagram  = evolve_theme_mod( 'evl_instagram', '' );
 		$skype      = evolve_theme_mod( 'evl_skype', '' );
 		$youtube    = evolve_theme_mod( 'evl_youtube', '' );
+		$vimeo      = evolve_theme_mod( 'evl_vimeo', '' );
 		$flickr     = evolve_theme_mod( 'evl_flickr', '' );
 		$linkedin   = evolve_theme_mod( 'evl_linkedin', '' );
 		$pinterest  = evolve_theme_mod( 'evl_pinterest', '' );
@@ -1147,7 +1147,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $rss_feed ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'RSS Feed', 'evolve' ); ?>"><?php echo evolve_get_svg( 'rss' ); ?></a>
+                       title="<?php esc_attr_e('RSS Feed', 'evolve'); ?>" aria-label="<?php esc_attr_e('RSS Feed', 'evolve'); ?>"><?php echo evolve_get_svg( 'rss' ); ?></a>
                 </li>
 
 			<?php }
@@ -1156,7 +1156,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
                 <li><a target="_blank" href="<?php if ( $newsletter != "" ) {
 						echo esc_attr( $newsletter );
 					} ?>" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e( 'Newsletter', 'evolve' ); ?>"><?php echo evolve_get_svg( 'email' ); ?></a>
+                       title="<?php esc_attr_e('Newsletter', 'evolve'); ?>" aria-label="<?php esc_attr_e('Newsletter', 'evolve'); ?>"><?php echo evolve_get_svg( 'email' ); ?></a>
                 </li>
 
 			<?php }
@@ -1164,7 +1164,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $facebook ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'Facebook', 'evolve' ); ?>"><?php echo evolve_get_svg( 'facebook' ); ?></a>
+                       title="<?php esc_attr_e('Facebook', 'evolve'); ?>" aria-label="<?php esc_attr_e('Facebook', 'evolve'); ?>"><?php echo evolve_get_svg( 'facebook' ); ?></a>
                 </li>
 
 			<?php }
@@ -1172,7 +1172,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $twitter_id ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'X', 'evolve' ); ?>"><?php echo evolve_get_svg( 'twitter' ); ?></a>
+                       title="<?php esc_attr_e('X', 'evolve'); ?>" aria-label="<?php esc_attr_e('X', 'evolve'); ?>"><?php echo evolve_get_svg( 'twitter' ); ?></a>
                 </li>
 
 			<?php }
@@ -1180,14 +1180,14 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $instagram ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'Instagram', 'evolve' ); ?>"><?php echo evolve_get_svg( 'instagram' ); ?></a>
+                       title="<?php esc_attr_e('Instagram', 'evolve'); ?>" aria-label="<?php esc_attr_e('Instagram', 'evolve'); ?>"><?php echo evolve_get_svg( 'instagram' ); ?></a>
                 </li>
 
 			<?php }
 			if ( ! empty( $skype ) ) { ?>
 
                 <li><a href="skype:<?php echo esc_attr( $skype ); ?>?call" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e( 'Skype', 'evolve' ); ?>"><?php echo evolve_get_svg( 'skype' ); ?></a>
+                       title="<?php esc_attr_e('Skype', 'evolve'); ?>" aria-label="<?php esc_attr_e('Skype', 'evolve'); ?>"><?php echo evolve_get_svg( 'skype' ); ?></a>
                 </li>
 
 			<?php }
@@ -1195,7 +1195,15 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $youtube ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'YouTube', 'evolve' ); ?>"><?php echo evolve_get_svg( 'youtube' ); ?></a>
+                       title="<?php esc_attr_e('YouTube', 'evolve'); ?>" aria-label="<?php esc_attr_e('YouTube', 'evolve'); ?>"><?php echo evolve_get_svg( 'youtube' ); ?></a>
+                </li>
+
+			<?php }
+			if ( ! empty( $vimeo ) ) { ?>
+
+                <li><a target="_blank" href="<?php echo esc_attr( $vimeo ); ?>" data-toggle="tooltip"
+                       data-placement="bottom"
+                       title="<?php esc_attr_e('Vimeo', 'evolve'); ?>" aria-label="<?php esc_attr_e('Vimeo', 'evolve'); ?>"><?php echo evolve_get_svg( 'vimeo' ); ?></a>
                 </li>
 
 			<?php }
@@ -1203,7 +1211,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $flickr ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'Flickr', 'evolve' ); ?>"><?php echo evolve_get_svg( 'flickr' ); ?></a>
+                       title="<?php esc_attr_e('Flickr', 'evolve'); ?>" aria-label="<?php esc_attr_e('Flickr', 'evolve'); ?>"><?php echo evolve_get_svg( 'flickr' ); ?></a>
                 </li>
 
 			<?php }
@@ -1211,7 +1219,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $linkedin ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'LinkedIn', 'evolve' ); ?>"><?php echo evolve_get_svg( 'linkedin' ); ?></a>
+                       title="<?php esc_attr_e('LinkedIn', 'evolve'); ?>" aria-label="<?php esc_attr_e('LinkedIn', 'evolve'); ?>"><?php echo evolve_get_svg( 'linkedin' ); ?></a>
                 </li>
 
 			<?php }
@@ -1219,7 +1227,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $pinterest ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'Pinterest', 'evolve' ); ?>"><?php echo evolve_get_svg( 'pinterest' ); ?></a>
+                       title="<?php esc_attr_e('Pinterest', 'evolve'); ?>" aria-label="<?php esc_attr_e('Pinterest', 'evolve'); ?>"><?php echo evolve_get_svg( 'pinterest' ); ?></a>
                 </li>
 
 			<?php }
@@ -1227,7 +1235,7 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 
                 <li><a target="_blank" href="<?php echo esc_attr( $tumblr ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
-                       title="<?php esc_attr_e( 'Tumblr', 'evolve' ); ?>"><?php echo evolve_get_svg( 'tumblr' ); ?></a>
+                       title="<?php esc_attr_e('Tumblr', 'evolve'); ?>" aria-label="<?php esc_attr_e('Tumblr', 'evolve'); ?>"><?php echo evolve_get_svg( 'tumblr' ); ?></a>
                 </li>
 
 			<?php } ?>
@@ -1259,7 +1267,7 @@ if ( ! function_exists( 'evolve_sharethis' ) ) {
                 <div class="share-this">
 
                     <a rel="nofollow" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e('Share on X', 'evolve'); ?>" target="_blank"
+                       title="<?php esc_attr_e('Share on X', 'evolve'); ?>" aria-label="<?php esc_attr_e('Share on X', 'evolve'); ?>" target="_blank"
                        href="https://x.com/intent/tweet?text=<?php echo urlencode($post->post_title); ?>&amp;url=<?php echo urlencode(get_the_permalink()); ?>"
                        ); ?>
 
@@ -1267,28 +1275,28 @@ if ( ! function_exists( 'evolve_sharethis' ) ) {
 
                     </a>
                     <a rel="nofollow" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e( 'Share on Facebook', 'evolve' ); ?>" target="_blank"
+                       title="<?php esc_attr_e('Share on Facebook', 'evolve'); ?>" aria-label="<?php esc_attr_e('Share on Facebook', 'evolve'); ?>" target="_blank"
                        href="https://www.facebook.com/sharer/sharer.php?u=<?php the_permalink(); ?>&amp;t=<?php echo esc_attr( $post->post_title ); ?>">
 
 						<?php echo evolve_get_svg( 'facebook' ); ?>
 
                     </a>
                     <a rel="nofollow" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e( 'Share on Pinterest', 'evolve' ); ?>" target="_blank"
+                       title="<?php esc_attr_e('Share on Pinterest', 'evolve'); ?>" aria-label="<?php esc_attr_e('Share on Pinterest', 'evolve'); ?>" target="_blank"
                        href="https://pinterest.com/pin/create/button/?url=<?php the_permalink(); ?>&media=<?php echo esc_attr( $image_url ); ?>&description=<?php echo esc_attr( $post->post_title ); ?>">
 
 						<?php echo evolve_get_svg( 'pinterest' ); ?>
 
                     </a>
                     <a rel="nofollow" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e( 'Share by Email', 'evolve' ); ?>" target="_blank"
+                       title="<?php esc_attr_e('Share by Email', 'evolve'); ?>" aria-label="<?php esc_attr_e('Share by Email', 'evolve'); ?>" target="_blank"
                        href="https://www.addtoany.com/email?linkurl=<?php the_permalink(); ?>&linkname=<?php echo $post->post_title; ?>">
 
 						<?php echo evolve_get_svg( 'email' ); ?>
 
                     </a>
                     <a rel="nofollow" data-toggle="tooltip" data-placement="bottom"
-                       title="<?php esc_attr_e( 'More options', 'evolve' ); ?>"
+                       title="<?php esc_attr_e('More options', 'evolve'); ?>" aria-label="<?php esc_attr_e('More options', 'evolve'); ?>"
                        target="_blank"
                        href="https://www.addtoany.com/share_save#url=<?php the_permalink(); ?>&linkname=<?php echo $post->post_title; ?>">
 

@@ -64,7 +64,7 @@ if ( ! class_exists( 'evolve_woocommerce' ) ) {
 		}
 
         function before_container() {
-	        echo '<div id="primary" class="' . evolve_layout_class( $type = 1 ) . '">';
+	        echo '<div id="primary" role="main" class="' . evolve_layout_class( $type = 1 ) . '">';
 		}
 
 		function before_single_product() {
@@ -2105,9 +2105,9 @@ if ( evolve_theme_mod( 'evl_woocommerce_acc_link_main_nav', 0 ) == "0" && evolve
 
     global $woocommerce; ?>
 
-                <nav class="navbar navbar-expand-md woocommerce float-md-right">
+                <nav aria-label="<?php esc_attr_e( "Cart", "evolve" ); ?>" class="navbar navbar-expand-md woocommerce float-md-right">
 
-                    <div class="navbar-toggler woocommerce-toggler" data-toggle="collapse"
+                    <div class="navbar-toggler woocommerce-toggler" role="button" tabindex="0" data-toggle="collapse"
                          data-target="#woocommerce-menu"
                          aria-controls="woocommerce-menu" aria-expanded="false" aria-label="<?php _e( "Cart", "evolve" ); ?>">
 

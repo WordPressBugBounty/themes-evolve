@@ -102,8 +102,9 @@ function evole_change_draft_mods($option, $mod)
 
 $evolve_theme             = wp_get_theme();
 $evolve_theme_version     = $evolve_theme['Version'];
-$evolve_theme_name        = $evolve_theme['Name'];
-$evolve_theme_description = $evolve_theme['Description'];
+// Untranslated on purpose: translations are not loaded yet at this point (see the About page for the translated text).
+$evolve_theme_name        = $evolve_theme->display( 'Name', false, false );
+$evolve_theme_description = $evolve_theme->display( 'Description', false, false );
 
 /*
     Theme Setup
@@ -770,6 +771,12 @@ require get_parent_theme_file_path( '/inc/front-page-elements.php' );
     ======================================= */
 
 require get_parent_theme_file_path( '/inc/admin/customizer/customizer.php' );
+
+/*
+    Google Fonts Stored on This Website
+    ======================================= */
+
+require get_parent_theme_file_path( '/inc/local-fonts.php' );
 
 /*
     Plugins Support
